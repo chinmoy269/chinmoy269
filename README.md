@@ -1,16 +1,6 @@
 <img src="./study.svg" width="100%" alt="Hi, I’m Chinmoy Samanta, a final-year BCA student at IEM. A student works at a laptop beside a window overlooking a moonlit city.">
 
-I’m **Chinmoy Samanta**, a final-year BCA student at the **Institute of Engineering & Management, Kolkata**. I’m learning Python, web development and prompt engineering by building tools that work across languages.
-
-**Open to remote internships** in generative AI, prompt writing and evaluating AI responses. [Connect on LinkedIn](https://www.linkedin.com/in/chinmoy-samanta-780ba43b4/)
-
 ## What I’m building
-
-### [Campus Attendance](https://github.com/chinmoy269/attendance-system)
-
-Faculty display a rotating QR code and students scan it to check in with a registered passkey. The Django portal prevents duplicate check-ins and lets faculty correct records and export reports to Excel or PDF.
-
-[Explore the data models](https://github.com/chinmoy269/attendance-system/blob/main/backend/college/models.py) · [Project updates](https://github.com/chinmoy269/attendance-system/commits/main/)
 
 <table>
 <tr>
@@ -25,6 +15,16 @@ Faculty display a rotating QR code and students scan it to check in with a regis
 <p>Give Caption AI a photo or short video and a note about the moment. Compare suggestions, then translate a favourite into Bengali, Hindi or English.</p>
 <p><strong>Try the same sunset twice.</strong> First leave the note blank. Then add “Walking home after my last exam”. How does the mood change? Which details did the AI add on its own?</p>
 <a href="https://github.com/chinmoy269/Caption-AI"><b>Caption AI</b></a> · <a href="https://github.com/chinmoy269/Caption-AI/blob/main/app.py#L67-L81">Caption prompt</a> · <a href="https://github.com/chinmoy269/Caption-AI/blob/main/app.py#L84-L96">Translation</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="middle">
+<a href="https://github.com/chinmoy269/attendance-system"><img src="./attendance.svg" width="100%" alt="Project 03 · Campus Attendance · QR codes and passkeys"></a>
+</td>
+<td width="50%" valign="top">
+<p>Faculty display a rotating QR code. Students scan it and use a registered passkey to mark themselves present.</p>
+<p><strong>What if someone scans twice?</strong> The Django portal blocks duplicate check-ins. Faculty can correct records and export reports to Excel or PDF.</p>
+<a href="https://github.com/chinmoy269/attendance-system"><b>Campus Attendance</b></a> · <a href="https://github.com/chinmoy269/attendance-system/blob/main/backend/college/models.py">Data models</a> · <a href="https://github.com/chinmoy269/attendance-system/commits/main/">Updates</a>
 </td>
 </tr>
 </table>
