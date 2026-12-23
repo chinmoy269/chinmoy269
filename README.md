@@ -26,7 +26,7 @@
 </tr>
 </table>
 
-<a href="https://github.com/chinmoy269?tab=repositories"><img src="./link-all.svg" alt="All repositories" height="32"></a> <a href="https://www.linkedin.com/in/chinmoy-samanta-780ba43b4/"><img src="./link-linkedin.svg" alt="LinkedIn" height="32"></a> <a href="https://www.instagram.com/real_x_bande_official"><img src="./instagram.svg" alt="Instagram" height="32"></a> <a href="https://www.facebook.com/princesid.ayu.9"><img src="./facebook.svg" alt="Facebook" height="32"></a>
+<a href="https://github.com/chinmoy269?tab=repositories"><img src="./link-all.svg" alt="All repositories" height="32"></a> <a href="https://www.linkedin.com/in/chinmoy-samanta-780ba43b4/"><img src="./link-linkedin.svg" alt="LinkedIn" height="32"></a> <a href="https://www.instagram.com/real_x_bande_official"><img src="./link-instagram.svg" alt="Instagram" height="32"></a> <a href="https://www.facebook.com/princesid.ayu.9"><img src="./link-facebook.svg" alt="Facebook" height="32"></a>
 
 ## What I’m learning
 
