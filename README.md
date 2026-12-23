@@ -29,7 +29,7 @@
 </tr>
 </table>
 
-<a href="https://github.com/chinmoy269?tab=repositories"><img src="./link-all.svg" alt="All repositories" height="32"></a>
+<a href="https://github.com/chinmoy269?tab=repositories"><img src="./link-all.svg" alt="All repositories" height="32"></a> <a href="https://www.linkedin.com/in/chinmoy-samanta-780ba43b4/"><img src="./link-linkedin.svg" alt="LinkedIn" height="32"></a>
 
 ## What I’m learning
 
