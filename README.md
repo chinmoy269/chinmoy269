@@ -4,30 +4,32 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-<a href="https://github.com/chinmoy269/NEWSGUARD"><img src="./newsguard.svg" width="100%" alt="NewsGuard · Check news sources"></a>
-<p>When someone forwards a news screenshot, how do you check the claim? NewsGuard extracts the text and shows passages from published reports so you can compare them yourself.</p>
-<p><strong>One word matters.</strong> In a Bengali test, adding <strong>না</strong> changes “schools will be closed” to “schools will not be closed”. The checker flags the contradiction.</p>
-<a href="https://github.com/chinmoy269/NEWSGUARD"><b>NewsGuard</b></a> · <a href="https://github.com/chinmoy269/NEWSGUARD/blob/main/tests/test_detector.py#L119-L134">Bilingual test</a> · <a href="https://github.com/chinmoy269/NEWSGUARD/blob/main/services/detector_service.py#L98-L132">How it works</a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/chinmoy269/Caption-AI"><img src="./caption.svg" width="100%" alt="Caption AI · Write captions across languages"></a>
-<p>Give Caption AI a photo or short video and a note about the moment. Compare suggestions, then translate a favourite into Bengali, Hindi or English.</p>
-<p><strong>Try the same sunset twice.</strong> First leave the note blank. Then add “Walking home after my last exam”. How does the mood change? Which details did the AI add on its own?</p>
-<a href="https://github.com/chinmoy269/Caption-AI"><b>Caption AI</b></a> · <a href="https://github.com/chinmoy269/Caption-AI/blob/main/app.py#L67-L81">Caption prompt</a> · <a href="https://github.com/chinmoy269/Caption-AI/blob/main/app.py#L84-L96">Translation</a>
+<td width="46%" valign="middle"><a href="https://github.com/chinmoy269/NEWSGUARD"><img src="./newsguard.svg" width="100%" alt="NewsGuard repository"></a></td>
+<td width="54%" valign="middle">
+<p>Compare a claim from a screenshot with published reports. In a Bengali test, adding <strong>না</strong> reverses the meaning of a school closure notice. NewsGuard flags the contradiction.</p>
+<a href="https://github.com/chinmoy269/NEWSGUARD"><img src="./link-repo.svg" alt="Repository" height="32"></a> <a href="https://github.com/chinmoy269/NEWSGUARD/commits/main/"><img src="./link-history.svg" alt="Updates" height="32"></a><br>
+<a href="https://github.com/chinmoy269/NEWSGUARD/blob/main/tests/test_detector.py#L119-L134"><img src="./link-test.svg" alt="Bilingual test" height="32"></a> <a href="https://github.com/chinmoy269/NEWSGUARD/blob/main/services/detector_service.py#L101-L132"><img src="./link-code.svg" alt="How it works" height="32"></a>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="middle">
-<a href="https://github.com/chinmoy269/attendance-system"><img src="./attendance.svg" width="100%" alt="Project 03 · Campus Attendance · QR codes and passkeys"></a>
+<td width="46%" valign="middle"><a href="https://github.com/chinmoy269/Caption-AI"><img src="./caption.svg" width="100%" alt="Caption AI repository"></a></td>
+<td width="54%" valign="middle">
+<p>Turn a photo or short video into captions in Bengali, Hindi or English. Try the same sunset with and without the note <em>“Walking home after my last exam.”</em></p>
+<a href="https://github.com/chinmoy269/Caption-AI"><img src="./link-repo.svg" alt="Repository" height="32"></a> <a href="https://github.com/chinmoy269/Caption-AI/commits/main/"><img src="./link-history.svg" alt="Updates" height="32"></a><br>
+<a href="https://github.com/chinmoy269/Caption-AI/blob/main/app.py#L122-L136"><img src="./link-prompt.svg" alt="Caption prompt" height="32"></a> <a href="https://github.com/chinmoy269/Caption-AI/blob/main/app.py#L139-L151"><img src="./link-lang.svg" alt="Translation" height="32"></a>
 </td>
-<td width="50%" valign="top">
-<p>Faculty display a rotating QR code. Students scan it and use a registered passkey to mark themselves present.</p>
-<p><strong>What if someone scans twice?</strong> The Django portal blocks duplicate check-ins. Faculty can correct records and export reports to Excel or PDF.</p>
-<a href="https://github.com/chinmoy269/attendance-system"><b>Campus Attendance</b></a> · <a href="https://github.com/chinmoy269/attendance-system/blob/main/backend/college/models.py">Data models</a> · <a href="https://github.com/chinmoy269/attendance-system/commits/main/">Updates</a>
+</tr>
+<tr>
+<td width="46%" valign="middle"><a href="https://github.com/chinmoy269/attendance-system"><img src="./attendance.svg" width="100%" alt="Campus Attendance repository"></a></td>
+<td width="54%" valign="middle">
+<p>Students scan a rotating QR code and confirm attendance with a passkey. The Django portal blocks duplicate check-ins and lets faculty correct records and export reports.</p>
+<a href="https://github.com/chinmoy269/attendance-system"><img src="./link-repo.svg" alt="Repository" height="32"></a> <a href="https://github.com/chinmoy269/attendance-system/commits/main/"><img src="./link-history.svg" alt="Updates" height="32"></a><br>
+<a href="https://github.com/chinmoy269/attendance-system/blob/main/backend/college/models.py#L130-L160"><img src="./link-data.svg" alt="Data models" height="32"></a> <a href="https://github.com/chinmoy269/attendance-system/blob/main/backend/college/models.py#L70-L84"><img src="./link-key.svg" alt="Passkeys" height="32"></a>
 </td>
 </tr>
 </table>
+
+<a href="https://github.com/chinmoy269?tab=repositories"><img src="./link-all.svg" alt="All repositories" height="32"></a>
 
 ## What I’m learning
 
@@ -35,8 +37,6 @@
 
 - **Prompt engineering** · How to guide tone and language while keeping captions faithful to the photo.
 - **Python and Flask** · How to test what happens when two sources disagree or neither answers the question.
-
-[NewsGuard updates](https://github.com/chinmoy269/NEWSGUARD/commits/main/) · [Caption AI updates](https://github.com/chinmoy269/Caption-AI/commits/main/) · [All repositories](https://github.com/chinmoy269?tab=repositories)
 
 ## Beyond coding
 
